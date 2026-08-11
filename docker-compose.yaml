@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    container_name: api-usuarios-nest
+    environment:
+      PORT: 3000
+      TZ: America/Sao_Paulo
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+

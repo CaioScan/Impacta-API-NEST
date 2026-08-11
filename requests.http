@@ -1,0 +1,20 @@
+@baseUrl = http://localhost:3000
+
+### Criar usuário
+POST {{baseUrl}}/usuarios
+Content-Type: application/json
+
+{
+  "nome": "Ana Souza",
+  "email": "ana.souza@email.com"
+}
+
+### Listar todos os usuários
+GET {{baseUrl}}/usuarios
+
+### Buscar usuário pelo ID
+GET {{baseUrl}}/usuarios/1
+
+### Excluir usuário pelo ID
+DELETE {{baseUrl}}/usuarios/1
+
