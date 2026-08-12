@@ -31,7 +31,10 @@ describe('API de usuários (e2e)', () => {
   it('executa o fluxo completo da atividade', async () => {
     const criacao = await request(app.getHttpServer())
       .post('/usuarios')
-      .send({ nome: 'Ana Souza', email: 'ana@exemplo.com' })
+      .send({
+        nome: 'Caio Scandiuzzi',
+        email: 'caio.scandiuzzi@email.com.br',
+      })
       .expect(201);
 
     const usuarioCriado = criacao.body as Usuario;

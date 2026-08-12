@@ -4,11 +4,7 @@ API REST desenvolvida com Node.js, TypeScript e NestJS para a atividade da Aula 
 
 ## Alunos
 
-- Melissa Santos
-- Rafael Evangelista
-- Juan Pablo
-- Anderson Sousa
-- Kevin Siqueira
+- Caio Scandiuzzi
 
 ## Funcionalidades
 
@@ -40,8 +36,8 @@ Exemplo de corpo para criar um usuário:
 
 ```json
 {
-  "nome": "Ana Souza",
-  "email": "ana.souza@email.com"
+  "nome": "Caio Scandiuzzi",
+  "email": "caio.scandiuzzi@email.com.br"
 }
 ```
 

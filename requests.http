@@ -5,8 +5,8 @@ POST {{baseUrl}}/usuarios
 Content-Type: application/json
 
 {
-  "nome": "Ana Souza",
-  "email": "ana.souza@email.com"
+  "nome": "Caio Scandiuzzi",
+  "email": "caio.scandiuzzi@email.com.br"
 }
 
 ### Listar todos os usuários
@@ -17,4 +17,3 @@ GET {{baseUrl}}/usuarios/1
 
 ### Excluir usuário pelo ID
 DELETE {{baseUrl}}/usuarios/1
-
